@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# venv
+.venv/
+
+# outputs & logs
+out/
+*.xlsx
+*.csv
+
+# OS/IDE
+.DS_Store
+.vscode/
