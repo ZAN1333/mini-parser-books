@@ -1,11 +1,21 @@
-# Mini Parser (Demo): books.toscrape.com → Excel/CSV + logs
+# Mini Parser: books.toscrape.com → Excel/CSV + logs + incremental
 
 Тестовый проект:
-- сбор карточек с пагинацией
-- экспорт в Excel и CSV
-- логирование запусков и ошибок
+- парсинг каталога с пагинацией (HTML → данные)
+- экспорт результата в Excel и CSV
+- логирование запусков
+- инкрементальный режим: отдельная выгрузка **только новых** записей (дельта)
 
-Источник: https://books.toscrape.com/ 
+Источник: https://books.toscrape.com/
+
+---
+
+## Tech stack
+- Python 3.12+
+- requests, beautifulsoup4, lxml
+- pandas, openpyxl
+
+---
 
 ## Setup (WSL / Ubuntu)
 ```bash
