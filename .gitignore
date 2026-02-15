@@ -14,3 +14,5 @@ out/
 # OS/IDE
 .DS_Store
 .vscode/
+
+state/
